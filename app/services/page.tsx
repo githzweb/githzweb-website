@@ -8,7 +8,7 @@ import { hasWhatsApp, waLink } from "@/content/site";
 export const metadata: Metadata = {
   title: "Services & Prices: Business Websites, Catalogues, Google Setup",
   description:
-    "Business websites from RM900, catalogue websites from RM1,800, website moves from RM1,200, Google setup from RM350 and monthly care from RM150. Fixed prices agreed before work starts.",
+    "Business websites from RM900, catalogue websites from RM1,800, and Google setup with monthly care from RM350 plus RM150 a month. The exact price is agreed in writing before work starts.",
   alternates: { canonical: "/services" },
 };
 

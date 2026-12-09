@@ -26,7 +26,7 @@ const STEPS = [
     d: "A WhatsApp chat or a short call. What you sell, who your customers are, what's not working now. Free, and no pressure to go ahead.",
   },
   {
-    t: "I send a fixed price",
+    t: "I send you a price",
     d: "In writing, with the pages and features listed. If the price changes, it's because you asked for more, never a surprise invoice.",
   },
   {
@@ -152,7 +152,7 @@ export default function Home() {
         <Container>
           <Label>What I can build for you</Label>
           <h2 className="h max-w-[820px] text-[clamp(28px,4vw,44px)]">
-            Fixed prices, agreed on WhatsApp before I start.{" "}
+            Clear prices, agreed on WhatsApp before I start.{" "}
             <span className="text-muted">These are starting prices; you get the exact figure in writing.</span>
           </h2>
           <div className="mt-12 border-t border-line">

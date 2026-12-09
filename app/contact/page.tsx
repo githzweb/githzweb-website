@@ -9,7 +9,7 @@ import { hasWhatsApp, SITE, waLink } from "@/content/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "WhatsApp or email Githan Raj (githzweb) about a business website, catalogue website, website move or Google setup. Based in Johor Bahru, working across Malaysia.",
+    "WhatsApp or email Githan Raj (githzweb) about a business website, catalogue website, Google setup or monthly care. Based in Johor Bahru, working across Malaysia.",
   alternates: { canonical: "/contact" },
 };
 

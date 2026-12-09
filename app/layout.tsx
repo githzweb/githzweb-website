@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "website for small business Malaysia",
     "catalogue website Malaysia",
     "business website Johor",
-    "website rebuild Malaysia",
+    "Google Business Profile setup Malaysia",
   ],
   // Share preview (WhatsApp, Telegram, Facebook…): a real screenshot of the homepage hero.
   // Re-take it with a headless browser at 1200x630 if the hero changes.

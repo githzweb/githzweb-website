@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import { NAV, SITE } from "@/content/site";
 
+import { Logo } from "./Logo";
 import { Container } from "./ui";
 
 export function Footer() {
@@ -9,8 +10,11 @@ export function Footer() {
     <footer className="border-t border-line">
       <Container className="flex flex-col gap-6 py-10 text-sm text-muted md:flex-row md:items-center md:justify-between">
         <div>
-          <p className="font-head text-base font-semibold text-fg">githzweb</p>
-          <p className="mt-1">{SITE.tagline}</p>
+          <p>
+            <span className="sr-only">githzweb</span>
+            <Logo />
+          </p>
+          <p className="mt-3">{SITE.tagline}</p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
           {NAV.map((item) => (

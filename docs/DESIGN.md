@@ -22,8 +22,9 @@ Dark and light, both first-class. On a first visit the site follows the device s
 | `body` | `#C9C9CC` | `#3B3B3F` | paragraph text |
 | `muted` | `#8B8B90` | `#68686D` | secondary text, the grey half of headlines |
 | `dim` | `#5D5D62` | `#9B9BA0` | numbers, captions |
-| `accent` | `#D4FF3A` | `#4F6F00` | open accordion titles, the "available" dot (text-safe on each theme) |
-| `lime` | `#D4FF3A` | `#D4FF3A` | WhatsApp/primary buttons only, always with dark text (`onlime` #0B0B0C) |
+| `accent` | `#A8EE3F` | `#4F6F00` | open accordion titles, the "available" dot (text-safe on each theme) |
+| `lime` | `#A8EE3F` | `#A8EE3F` | WhatsApp/primary buttons only, always with dark text (`onlime` #0B0B0C) |
+| `brand` | `#A8EE3F` | `#6FAE1C` | the logo's G mark and Z only (slightly darker on the light theme so it stays visible) |
 
 Rules: lime is only for the main call to action (WhatsApp, Send). No gradients, no glows, no blobs. A very subtle grain texture sits over the whole page (opacity 0.07 dark / 0.035 light).
 
@@ -42,6 +43,7 @@ Rules: lime is only for the main call to action (WhatsApp, Send). No gradients, 
 ## Components
 - **Buttons:** primary = lime with dark text (WhatsApp icon when it opens WhatsApp); secondary = 1px `line` border.
 - **Services:** numbered list with big Anton titles; on the home page it's an accordion (`<details>`), and on /services each service has "Who it's for / What's included / What you provide" columns.
+- **Logo:** `components/Logo.tsx` (hand-traced SVG: angular G mark, divider, GITHZWEB wordmark with a green Z). Brand files in `public/brand/`, masters in `05 Images/githzweb logo`. Favicon (`app/icon.svg`) is the G mark only, on black.
 - **Header:** logo, nav, theme toggle, "Taking new projects" pill (photo + dot).
 
 ## Motion

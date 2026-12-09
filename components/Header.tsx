@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { NAV } from "@/content/site";
 
+import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { Container } from "./ui";
 
@@ -10,8 +11,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-[var(--headbg)] backdrop-blur-md">
       <Container className="flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="font-head text-lg font-semibold tracking-[-0.02em]" aria-label="githzweb home">
-          githzweb
+        <Link href="/" className="shrink-0" aria-label="githzweb home">
+          <Logo />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-7 text-sm text-muted md:flex">
           {NAV.map((item) => (

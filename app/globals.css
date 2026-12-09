@@ -11,7 +11,8 @@
   --body: #c9c9cc;
   --muted: #8b8b90;
   --dim: #5d5d62;
-  --accent: #d4ff3a;
+  --accent: #a8ee3f;
+  --brand: #a8ee3f;
   --headbg: rgb(11 11 12 / 0.8);
   --grain: 0.07;
   --shadow: 0 30px 60px rgb(0 0 0 / 0.6);
@@ -27,6 +28,7 @@
   --muted: #68686d;
   --dim: #9b9ba0;
   --accent: #4f6f00;
+  --brand: #6fae1c;
   --headbg: rgb(246 245 241 / 0.82);
   --grain: 0.035;
   --shadow: 0 24px 50px rgb(0 0 0 / 0.18);
@@ -43,7 +45,8 @@
   --color-muted: var(--muted);
   --color-dim: var(--dim);
   --color-accent: var(--accent);
-  --color-lime: #d4ff3a;
+  --color-brand: var(--brand);
+  --color-lime: #a8ee3f;
   --color-onlime: #0b0b0c;
   --color-wa: #25d366;
   --font-sans: var(--font-inter);
